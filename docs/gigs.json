@@ -1,13 +1,5 @@
 [
  {
-  "title": "Flo & Joan",
-  "start": "2026-12-01T18:30:00",
-  "venue": "Peddler Warehouse",
-  "url": "https://leadmill.co.uk/event/flo-joan-the-steamworks/",
-  "image": "https://leadmill.co.uk/wp-content/uploads/2025/11/Web-1.jpg",
-  "until": null
- },
- {
   "title": "The Leadmill Comedy Club",
   "start": "2026-12-02T19:00:00",
   "venue": "The Steamworks",
@@ -101,6 +93,14 @@
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-08-01-2027/event/3500657A74181914",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Fatiha el-Ghorri: Cockney Stacking Doll",
+  "start": "2027-01-08T19:30:00",
+  "venue": "Montgomery Theatre",
+  "url": "https://www.sheffieldtheatres.co.uk/events/fatiha-el-ghorri",
+  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/FEG_CockneyStackingDoll_2026_11_13_Sheffield_Website_2500x1380px_v1.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779360679&s=2faa397ca47c13b8ee8dc03ce5a57099",
   "until": null
  },
  {
@@ -461,6 +461,14 @@
   "venue": "The Steamworks",
   "url": "https://leadmill.co.uk/event/ted-hill-the-steamworks/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/07/ted-hill-web.jpg",
+  "until": null
+ },
+ {
+  "title": "Spencer Jones",
+  "start": "2027-04-21T18:30:00",
+  "venue": "The Steamworks",
+  "url": "https://leadmill.co.uk/event/spencer-jones/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/11/spencer-jones-web.jpg",
   "until": null
  },
  {
