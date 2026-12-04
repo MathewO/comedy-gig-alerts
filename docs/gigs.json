@@ -1,13 +1,5 @@
 [
  {
-  "title": "The Leadmill Comedy Club",
-  "start": "2026-12-02T19:00:00",
-  "venue": "The Steamworks",
-  "url": "https://leadmill.co.uk/event/leadmill-comedy-club-december/",
-  "image": "https://leadmill.co.uk/wp-content/uploads/2022/10/Leadmill-Comedy-CLub-Web.jpg",
-  "until": null
- },
- {
   "title": "Chris Ramsey - Here, Man!",
   "start": "2026-12-04T19:30:00",
   "venue": "Sheffield City Hall Oval Hall",
@@ -222,6 +214,14 @@
   "url": "https://www.sheffieldtheatres.co.uk/events/amy-gledhill",
   "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Amy-Gledhill-Thanks-Digital-Screens-1920_1080.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779367244&s=721c3a5810b7eff24e70a92fccc723fa",
   "until": "2027-02-05T20:00:00"
+ },
+ {
+  "title": "Rory Cargill & Sharifa Butterfly",
+  "start": "2027-02-05T18:30:00",
+  "venue": "Sheffield Plate",
+  "url": "https://leadmill.co.uk/event/rory-sharifa/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/Web.png",
+  "until": null
  },
  {
   "title": "Scott Bennett: Stuff",
