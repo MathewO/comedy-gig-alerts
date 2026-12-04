@@ -256,6 +256,14 @@
   "until": null
  },
  {
+  "title": "Alice Snedden & Rose Matafeo WiP",
+  "start": "2027-02-12T18:30:00",
+  "venue": "Foundry",
+  "url": "https://leadmill.co.uk/event/alice-rose-wip/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/Alice-Snedden.jpg",
+  "until": null
+ },
+ {
   "title": "Hannah East",
   "start": "2027-02-13T14:00:00",
   "venue": "Peddler Warehouse",
@@ -365,6 +373,14 @@
   "venue": "Sheffield Plate",
   "url": "https://leadmill.co.uk/event/dom-mcgovern/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/11/Piggy-Web.png",
+  "until": null
+ },
+ {
+  "title": "Harriet Kemsley: Floozy",
+  "start": "2027-03-17T19:30:00",
+  "venue": "Montgomery Theatre",
+  "url": "https://www.sheffieldtheatres.co.uk/events/harriet-kemsley-floozy",
+  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Harriet-Kemsley-Sheffield-Website-Image.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1796303237&s=6d7fb2c7ab44fcbe934d593515166bcd",
   "until": null
  },
  {
@@ -576,11 +592,27 @@
   "until": null
  },
  {
+  "title": "Flo & Joan: With Feeling",
+  "start": "2027-05-19T19:30:00",
+  "venue": "Montgomery Theatre",
+  "url": "https://www.sheffieldtheatres.co.uk/events/flo-and-joan-with-feeling",
+  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/FJWF_Ext_See_1000x584.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1795522461&s=7730255932fbb063bdeb59fbe21cd669",
+  "until": null
+ },
+ {
   "title": "Matt Bragg: Stand Up Comic",
   "start": "2027-05-20T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/matt-bragg-stand-up-comic-sheffield-20-05-2027/event/35006479E592ADC1",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/fa7/04aee24b-8061-4238-92e3-2fca72619fa7_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Mark Steel: What The F*** is Going On?",
+  "start": "2027-05-20T19:30:00",
+  "venue": "Montgomery Theatre",
+  "url": "https://www.sheffieldtheatres.co.uk/events/mark-steel-2027",
+  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/MarkSteel_WTF_Tour_1920x1080_ATG.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1795524912&s=c18faddd8a2064ff83039a087272df44",
   "until": null
  },
  {
