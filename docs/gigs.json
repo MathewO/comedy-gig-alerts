@@ -632,6 +632,14 @@
   "until": null
  },
  {
+  "title": "Stuart Mitchell & Friends",
+  "start": "2027-06-20T19:00:00",
+  "venue": "The Steamworks",
+  "url": "https://leadmill.co.uk/event/stuart-mitchell-friends-the-steamworks/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2025/03/stuart-mitchell-website.jpg",
+  "until": null
+ },
+ {
   "title": "Gary Delaney: Gary On Laughing",
   "start": "2027-06-29T19:30:00",
   "venue": "Montgomery Theatre",
@@ -653,6 +661,14 @@
   "venue": "The Steamworks",
   "url": "https://leadmill.co.uk/event/jeff-innocent-the-steamworks/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/09/jeff-innocent-web.jpg",
+  "until": null
+ },
+ {
+  "title": "We Saw That",
+  "start": "2027-09-20T18:30:00",
+  "venue": "The Steamworks",
+  "url": "https://leadmill.co.uk/event/we-saw-that/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/we-saw-that-web.jpg",
   "until": null
  },
  {
@@ -725,6 +741,14 @@
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/kiri-pritchardmclean-josgin-sheffield-25-11-2027/event/35006555FA05B242",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/e91/3c373ed0-6018-416e-b558-6fd668324e91_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Emmanuel Sonubi",
+  "start": "2027-12-02T18:30:00",
+  "venue": "Foundry",
+  "url": "https://leadmill.co.uk/event/emmanuel-sonubi/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/emmanuel-sonubi-web.jpg",
   "until": null
  }
 ]
