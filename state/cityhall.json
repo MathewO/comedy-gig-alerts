@@ -557,15 +557,6 @@
   "start": "2026-12-18",
   "title": "Last Laugh Comedy Club"
  },
- "https://www.sheffieldcityhall.co.uk/event/last-laugh-comedy-club/tm_1adfz_3gktmdk_r/": {
-  "desc": "The Last Laugh Comedy Club has been with us for over 16 years, and continues to be one of the most respected and important comedy clubs in the country. A fantastic place for a big night out in the heart of the city, our show has a compere and three brilliant comedians, all in the spectacular surroundings of The Memorial Hall... Come and see why we've been running in Sheffield for nearly three decades!",
-  "end": "2026-12-12",
-  "hall": "Sheffield City Hall Memorial Hall",
-  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
-  "link": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-12-12-2026/event/3500652FF70C665E",
-  "start": "2026-12-12",
-  "title": "Last Laugh Comedy Club"
- },
  "https://www.sheffieldcityhall.co.uk/event/last-laugh-comedy-club/tm_1adfz_4gkb08bfe/": {
   "desc": "The Last Laugh Comedy Club has been with us for over 16 years, and continues to be one of the most respected and important comedy clubs in the country. A fantastic place for a big night out in the heart of the city, our show has a compere and three brilliant comedians, all in the spectacular surroundings of The Memorial Hall... Come and see why we've been running in Sheffield for nearly three decades!",
   "end": "2026-12-31",
@@ -673,6 +664,15 @@
   "link": "https://www.ticketmaster.co.uk/lighthouse-familycelebrating-ocean-drive-and-all-sheffield-07-03-2027/event/3500654FA2C556F9",
   "start": "2027-03-07",
   "title": "Lighthouse Family-CELEBRATING OCEAN DRIVE AND ALL THEIR GREATEST HITS"
+ },
+ "https://www.sheffieldcityhall.co.uk/event/love-actually-in-concert-film-with-live-orchestra/tm_1adfz_bgkcwt_qw/": {
+  "desc": "Love Actually In Concert - film screening accompanied by a live orchestra & vocalist. Celebrating 10 Years of Love Actually In Concert.",
+  "end": "2027-12-09",
+  "hall": "Sheffield City Hall Oval Hall",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/755/985350cf-8117-42f4-aa1a-1d97a3221755_SOURCE",
+  "link": "https://www.ticketmaster.co.uk/love-actually-in-concert-film-with-sheffield-09-12-2027/event/3500658B7DA596BD",
+  "start": "2027-12-09",
+  "title": "Love Actually In Concert - Film With Live Orchestra"
  },
  "https://www.sheffieldcityhall.co.uk/event/lucy-beaumont%3a-bad-at-quiz-shows-good-with-weirdos/tm_1adfz_egktjhkhc/": {
   "desc": "After costing a gameshow contestant \u00a379,000 on primetime TV and spectacularly flopping on Mastermind, Lucy Beaumont is returning to what she does best. Her new tour Bad at Quiz Shows, Good with Weirdos promises to be a show of chaotic brilliance, where half-formed thoughts on the deeply ordinary transform into the surreal and extraordinary. From going into hiding after Traitors to making cow udder couture on Sewing Bee, Lucy proves that normal is very overrated. A great night out guaranteed.",
@@ -1024,15 +1024,6 @@
   "link": "https://www.ticketmaster.co.uk/saxon-gods-of-thunder-sheffield-21-02-2027/event/350064D2AD6CB977",
   "start": "2027-02-21",
   "title": "Saxon - Gods Of Thunder"
- },
- "https://www.sheffieldcityhall.co.uk/event/sheffield-international-concert-season-2026-27-black-dyke-band/tm_17u8v0g61mhhpux/": {
-  "desc": "Join the Black Dyke Band, Sheffield Philharmonic Chorus and Sheffield Youth Choirs for this sparkling seasonal celebration as they come together for an afternoon filled with carols for the choirs, musical gems for the band and audience singalongs. Presented by BBC Look North's Amy Garcia as she guides us through all the festive favourites in this Christmas tradition like no other.",
-  "end": "2026-12-12",
-  "hall": "Sheffield City Hall Oval Hall",
-  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/786/cf08847a-b010-4f0d-aed6-9acaa1c49786_SOURCE",
-  "link": "https://www.ticketmaster.co.uk/sheffield-international-concert-season-202627-black-sheffield-12-12-2026/event/350064ADDBF25DA2",
-  "start": "2026-12-12",
-  "title": "Sheffield International Concert Season 2026/27 - Black Dyke Band"
  },
  "https://www.sheffieldcityhall.co.uk/event/sheffield-international-concert-season-2026-27-czech-orchestra/tm_17u8v0g61spu0ek/": {
   "desc": "The Czech National Symphony Orchestra returns with its Music Director, the internationally acclaimed conductor Steven Mercurio, bringing a programme that celebrates the spirit of Bohemia. Smetana opens each half of the concert: first, the sparkling overture to his opera The Bartered Bride and then his vivid musical picture immortalizing the Vltava river that flows through Prague. Symphony evokes birdsong, rustic folk dances and the open landscapes and natural surroundings of Vysoka, a village in central Bohemia where the composer wrote the work. To complete the programme is Rachmaninov's mighty Second Piano Concerto, treasured for its sweeping lyricism, rich harmonies, and heartfelt emotion. To take the solo role is Mark Bebbington, fast emerging as one of Britain's most distinctive and innovative pianists.",
