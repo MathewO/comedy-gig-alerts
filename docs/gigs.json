@@ -32,6 +32,14 @@
   "until": null
  },
  {
+  "title": "The Leadmill Comedy Club",
+  "start": "2027-01-06T19:00:00",
+  "venue": "The Steamworks",
+  "url": "https://leadmill.co.uk/event/leadmill-comedy-club/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2022/10/Leadmill-Comedy-CLub-Web.jpg",
+  "until": null
+ },
+ {
   "title": "Last Laugh Comedy Club",
   "start": "2027-01-08T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
@@ -694,6 +702,14 @@
   "url": "https://www.sheffieldtheatres.co.uk/events/porridge",
   "image": "https://sheffield-theatres.transforms.svdcdn.com/production/Porridge-Social_1920-x-1080px.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790846395&s=9d4703c3a9beba24b4abf8e5f73821b8",
   "until": "2027-10-27T19:30:00"
+ },
+ {
+  "title": "Henry Normal",
+  "start": "2027-11-16T18:30:00",
+  "venue": "The Steamworks",
+  "url": "https://leadmill.co.uk/event/henry-normal/",
+  "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/web-3.png",
+  "until": null
  },
  {
   "title": "Micky Overman",
