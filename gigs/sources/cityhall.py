@@ -17,6 +17,7 @@ from ..http import get
 from ..model import Event
 
 NAME = "cityhall"
+UNSURE: list[Event] = []   # City Hall shows not recognised as comedy, filled by fetch()
 SITEMAP = "https://www.sheffieldcityhall.co.uk/sitemap.xml"
 CACHE = Path(__file__).resolve().parents[2] / "state" / "cityhall.json"
 ACTS_FILE = Path(__file__).resolve().parents[1] / "comedy_acts.txt"
@@ -88,17 +89,18 @@ def fetch() -> list[Event]:
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True), encoding="utf-8")
     acts, never = _acts()
     events: list[Event] = []
+    maybe: list[Event] = []     # shows not recognised as comedy; run.py keeps one if another comedy source lists the same act
+    UNSURE.clear()
     for url, rec in cache.items():
         if rec.get("skip"):
             continue
         title = rec["title"].lower()
         if any(n in title for n in never):
             continue
-        if not (_COMEDY.search(rec.get("desc", "")) or _COMEDY.search(title) or any(a in title for a in acts)):
-            continue
+        is_comedy = _COMEDY.search(rec.get("desc", "")) or _COMEDY.search(title) or any(a in title for a in acts)
         start = datetime.fromisoformat(rec["start"][:10]).replace(hour=DEFAULT_TIME[0], minute=DEFAULT_TIME[1])
         end = datetime.fromisoformat(rec["end"][:10])
-        events.append(
+        (events if is_comedy else maybe).append(
             Event(
                 title=rec["title"],
                 start=start,
@@ -113,10 +115,11 @@ def fetch() -> list[Event]:
     # Two listings of one act on one day are two shows (e.g. matinee + evening). The page gives no
     # times, so number them rather than letting them merge into one.
     seen: dict[tuple, list[Event]] = {}
-    for e in events:
+    for e in events + maybe:
         seen.setdefault((e.start.date(), e.title.lower()), []).append(e)
     for group in seen.values():
         if len(group) > 1:
             for n, e in enumerate(sorted(group, key=lambda e: e.url), 1):
                 e.show = n
+    UNSURE.extend(maybe)
     return events
