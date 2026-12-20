@@ -110,4 +110,13 @@ def fetch() -> list[Event]:
                 timed=False,
             )
         )
+    # Two listings of one act on one day are two shows (e.g. matinee + evening). The page gives no
+    # times, so number them rather than letting them merge into one.
+    seen: dict[tuple, list[Event]] = {}
+    for e in events:
+        seen.setdefault((e.start.date(), e.title.lower()), []).append(e)
+    for group in seen.values():
+        if len(group) > 1:
+            for n, e in enumerate(sorted(group, key=lambda e: e.url), 1):
+                e.show = n
     return events
