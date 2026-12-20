@@ -2,12 +2,13 @@
 import importlib
 import json
 import pkgutil
+import re
 import sys
 from pathlib import Path
 
-from gigs import notify, sources
+from gigs import chortle, notify, sources
 from gigs.model import Event, act_of, uk_now
-from gigs.sources import performancevenues
+from gigs.sources import cityhall, performancevenues
 from gigs.render import render
 
 DOCS = Path(__file__).parent / "docs"
@@ -33,6 +34,20 @@ def prefer_university_pages(events, report: dict[str, str]) -> None:
     report["university-links"] = f"{swapped} Octagon links switched"
 
 
+def rescue_city_hall(merged: dict, report: dict[str, str]) -> None:
+    """City Hall's pages carry no genre. Keep a City Hall show when another source (all comedy-only) lists the same act."""
+    known = {act_of(e.title) for e in merged.values() if e.source != cityhall.NAME}
+    touring = [a for a in chortle.acts() if len(a) >= 8 or " " in a]   # skip very short names that could match inside other words
+    rescued = []
+    for e in cityhall.UNSURE:
+        plain = " " + re.sub(r"[^a-z0-9]+", " ", e.title.lower()).strip() + " "
+        if act_of(e.title) in known or any(f" {a} " in plain for a in touring):
+            e.venue = VENUE_ALIASES.get(e.venue, e.venue)
+            merged.setdefault(e.key(), e)
+            rescued.append(e.title)
+    report["cityhall-rescued"] = f"{len(rescued)} shows kept because another comedy source or Chortle's tour list names the act" + (": " + "; ".join(rescued[:8]) if rescued else "")
+
+
 def collect() -> tuple[list[Event], dict[str, str]]:
     merged: dict[tuple, Event] = {}
     report: dict[str, str] = {}
@@ -54,6 +69,11 @@ def collect() -> tuple[list[Event], dict[str, str]]:
             # Earlier source wins; fill any gaps from later ones.
             have.image = have.image or e.image
             have.price = have.price or e.price
+    rescue_city_hall(merged, report)
+    if any(e.source == cityhall.NAME for e in merged.values()):
+        # City Hall's own site is the fuller source; stand-up.co.uk's "City Hall" entries (Last Laugh) would show those nights twice under another name.
+        for k in [k for k, e in merged.items() if e.source == "standup" and e.venue == "City Hall"]:
+            del merged[k]
     prefer_university_pages(merged.values(), report)
     now = uk_now()
     upcoming = sorted((e for e in merged.values() if e.start >= now.replace(hour=0, minute=0)), key=lambda e: e.start)
