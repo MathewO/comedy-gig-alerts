@@ -3,3 +3,18 @@
 # A line starting with - means never include that act (for City Hall talks the word search wrongly catches).
 peter serafinowicz
 -helen sharman
+joanne mcnally
+ania magliano
+lucy beaumont
+gary meikle
+urzila carlson
+northern funny mummy
+w*nkernomics
+mike bubbins
+chris mccausland
+joe lycett
+paddy mcguinness
+alan carr
+jimmy carr
+tom allen
+-arches bar experience
