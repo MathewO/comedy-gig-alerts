@@ -11,7 +11,7 @@ NAME = "standup"
 URL = "https://stand-up.co.uk/comedy-sheffield"
 MAX_PAGES = 15
 
-_CARD = re.compile(r'<a class="public-event-card".*?</a>', re.S)
+_CARD = re.compile(r'<article class="public-event-card".*?</article>', re.S)
 
 
 def _field(pattern: str, card: str) -> str:
@@ -34,10 +34,10 @@ def fetch() -> list[Event]:
         cards = _CARD.findall(get(URL if page == 1 else f"{URL}?page={page}"))
         new = 0
         for card in cards:
-            if _field(r'public-event-card-town">(.*?)<', card) != "Sheffield":
+            if _field(r'public-event-card-town"[^>]*>(.*?)<', card) != "Sheffield":
                 continue
-            url = _field(r'href="([^"]+)"', card)
-            if url in events:
+            url = _field(r'public-event-card-cta"\s*href="([^"]+)"', card)
+            if not url or url in events:
                 continue
             venue = _field(r'public-event-card-venue"[^>]*>(.*?)<', card)
             events[url] = Event(
