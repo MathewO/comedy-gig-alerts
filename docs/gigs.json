@@ -8,6 +8,14 @@
   "until": null
  },
  {
+  "title": "Funhouse Comedy Club",
+  "start": "2027-01-03T18:00:00",
+  "venue": "New Barrack Tavern",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/funhouse-comedy-club-5/funhouse-comedy-club-5",
+  "image": "https://static.wegottickets.com/images/events/6b016d9f14d0e_event.jpeg",
+  "until": null
+ },
+ {
   "title": "The Leadmill Comedy Club",
   "start": "2027-01-06T19:00:00",
   "venue": "The Steamworks",
@@ -48,6 +56,14 @@
   "until": null
  },
  {
+  "title": "The Little last Laugh at The Lescar with Tom Douglas, Tom Taylor and Tony Burgess",
+  "start": "2027-01-14T19:30:00",
+  "venue": "The Lescar",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/the-little-last-laugh-at-the-lescar-with-tom-douglas-tom-taylor-and-tony-burgess/the-little-last-laugh-at-the-lescar-with-tom-douglas-tom-taylor-and-tony-burgess",
+  "image": "https://static.wegottickets.com/images/events/6b26632cca6b9_event.jpeg",
+  "until": null
+ },
+ {
   "title": "Last Laugh Comedy Club",
   "start": "2027-01-15T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
@@ -85,6 +101,14 @@
   "venue": "The Steamworks",
   "url": "https://leadmill.co.uk/event/tom-lawrinson-the-steamworks/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/09/tom-lawrinson-web.jpg",
+  "until": null
+ },
+ {
+  "title": "Romesh Ranganathan Will Change Your Life",
+  "start": "2027-01-21T20:00:00",
+  "venue": "Sheffield City Hall Oval Hall",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/romesh-ranganathan-will-change-your-life-43/romesh-ranganathan-will-change-your-life-43",
+  "image": "https://s1.ticketm.net/dam/a/fa4/084763fc-8904-4f14-b372-488c92733fa4_SOURCE",
   "until": null
  },
  {
@@ -144,11 +168,27 @@
   "until": null
  },
  {
+  "title": "JACK WHITEHALL: BAD INFLUENCE",
+  "start": "2027-02-03T18:30:00",
+  "venue": "Utilita Arena Sheffield",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/jack-whitehall-bad-influence-9/jack-whitehall-bad-influence-9",
+  "image": "https://s1.ticketm.net/dam/e/ef9/61ba19c9-6119-4113-b1a9-0aa179aa5ef9_SOURCE",
+  "until": null
+ },
+ {
   "title": "Emma Doran - Emmaculate",
   "start": "2027-02-03T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/emma-doran-emmaculate-sheffield-03-02-2027/event/3500647ABF6761D8",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/949/c47fde8b-b339-4015-945f-facda704f949_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Darren Walsh",
+  "start": "2027-02-03T19:30:00",
+  "venue": "The Greystones",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/darren-walsh/darren-walsh",
+  "image": "https://static.wegottickets.com/images/events/6accb4611e573_event.jpeg",
   "until": null
  },
  {
@@ -189,6 +229,22 @@
   "venue": "Sheffield Plate",
   "url": "https://leadmill.co.uk/event/hayley-ellis-sheffield-plate/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/09/hayley-ellis-web.jpg",
+  "until": null
+ },
+ {
+  "title": "COBO : Comedy Shutdown – Sheffield",
+  "start": "2027-02-07T17:45:00",
+  "venue": "Plate",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/cobo-comedy-shutdown-sheffield/cobo-comedy-shutdown-sheffield",
+  "image": "https://static.wegottickets.com/images/events/6b246c615624d_event.jpeg",
+  "until": null
+ },
+ {
+  "title": "Funhouse Comedy Club",
+  "start": "2027-02-07T18:00:00",
+  "venue": "New Barrack Tavern",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/funhouse-comedy-club-12/funhouse-comedy-club-12",
+  "image": "https://static.wegottickets.com/images/events/6b05f49556824_event.jpeg",
   "until": null
  },
  {
@@ -288,6 +344,14 @@
   "until": null
  },
  {
+  "title": "Frecheville Comedy Night",
+  "start": "2027-02-27T19:00:00",
+  "venue": "Frecheville Community Centre",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/frecheville-comedy-night/frecheville-comedy-night",
+  "image": "https://static.wegottickets.com/images/events/6ae79c53dd578_event.jpeg",
+  "until": null
+ },
+ {
   "title": "Chloe Petts",
   "start": "2027-02-28T18:30:00",
   "venue": "The Steamworks",
@@ -312,6 +376,14 @@
   "until": null
  },
  {
+  "title": "Funhouse Comedy Club",
+  "start": "2027-03-07T18:00:00",
+  "venue": "New Barrack Tavern",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/funhouse-comedy-club-17/funhouse-comedy-club-17",
+  "image": "https://static.wegottickets.com/images/events/6b05f4fa3261d_event.jpeg",
+  "until": null
+ },
+ {
   "title": "Maisie Adam – Whatsherface",
   "start": "2027-03-09T19:30:00",
   "venue": "Octagon Centre",
@@ -328,12 +400,36 @@
   "until": null
  },
  {
+  "title": "Funhouse Comedy Club",
+  "start": "2027-03-14T18:00:00",
+  "venue": "New Barrack Tavern",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/funhouse-comedy-club-18/funhouse-comedy-club-18",
+  "image": "https://static.wegottickets.com/images/events/6b05f55b8b186_event.jpeg",
+  "until": null
+ },
+ {
+  "title": "Benidorm: The Reunion",
+  "start": "2027-03-16T19:30:00",
+  "venue": "Sheffield City Hall Oval Hall",
+  "url": "https://www.ticketmaster.co.uk/benidorm-the-reunion-sheffield-16-03-2027/event/3500655EFCAFF916",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/715/95fcc74c-e28d-4460-ad72-e416e65dd715_SOURCE",
+  "until": null
+ },
+ {
   "title": "Murder, She Didn't Write",
   "start": "2027-03-18T19:30:00",
   "venue": "Montgomery Theatre",
   "url": "https://www.sheffieldtheatres.co.uk/events/murder-she-didnt-write",
   "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/MurderSheDidntWrite_1920-x-1080.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779361038&s=ba35c048eba4a06d15ce37f12e086b36",
   "until": "2027-03-20T19:30:00"
+ },
+ {
+  "title": "Andrew Bird - On Edge",
+  "start": "2027-03-18T20:00:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/andrew-bird-on-edge/andrew-bird-on-edge",
+  "image": "https://s1.ticketm.net/dam/e/cb1/93715988-47e7-441e-9496-e4d98f06ecb1_SOURCE",
+  "until": null
  },
  {
   "title": "Pierre Novellie",
@@ -401,7 +497,7 @@
  },
  {
   "title": "Mo Gilligan - the Mo You Know",
-  "start": "2027-04-09T19:30:00",
+  "start": "2027-04-09T19:00:00",
   "venue": "Sheffield City Hall Oval Hall",
   "url": "https://www.ticketmaster.co.uk/mo-gilligan-the-mo-you-know-sheffield-09-04-2027/event/3500648EE24051AF",
   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_700,q_75,w_700/v1/clients/asm-sheffieldcityhall/Mo_Gilligan_Clean_Socials_TW_fcc235a3-f0e5-4656-888a-3befe32599dc.jpg",
@@ -456,6 +552,14 @@
   "until": null
  },
  {
+  "title": "Lucy Beaumont: Bad At Quiz Shows, Good With Weirdos",
+  "start": "2027-04-22T19:00:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/lucy-beaumont-bad-at-quiz-shows-sheffield-22-04-2027/event/3500642FDCF06F2D",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/2a3/f03b02e6-6532-40a7-809a-2cfc599c22a3_SOURCE",
+  "until": null
+ },
+ {
   "title": "Danny Bowes (of Thunder)",
   "start": "2027-04-22T19:00:00",
   "venue": "Foundry",
@@ -472,16 +576,8 @@
   "until": null
  },
  {
-  "title": "Lucy Beaumont: Bad At Quiz Shows, Good With Weirdos",
-  "start": "2027-04-22T19:30:00",
-  "venue": "Sheffield City Hall Memorial Hall",
-  "url": "https://www.ticketmaster.co.uk/lucy-beaumont-bad-at-quiz-shows-sheffield-22-04-2027/event/3500642FDCF06F2D",
-  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/2a3/f03b02e6-6532-40a7-809a-2cfc599c22a3_SOURCE",
-  "until": null
- },
- {
   "title": "Al Murray - All You Need Is Guv",
-  "start": "2027-04-24T19:30:00",
+  "start": "2027-04-24T18:30:00",
   "venue": "Sheffield City Hall Oval Hall",
   "url": "https://www.ticketmaster.co.uk/al-murray-all-you-need-is-sheffield-24-04-2027/event/350064DA9D08A19E",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/d71/949b9bec-5b91-43d9-9da2-637d78c0bd71_SOURCE",
@@ -585,7 +681,7 @@
  },
  {
   "title": "Matt Bragg: Stand Up Comic",
-  "start": "2027-05-20T19:30:00",
+  "start": "2027-05-20T19:00:00",
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/matt-bragg-stand-up-comic-sheffield-20-05-2027/event/35006479E592ADC1",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/fa7/04aee24b-8061-4238-92e3-2fca72619fa7_SOURCE",
@@ -608,6 +704,14 @@
   "until": null
  },
  {
+  "title": "Scott Bennett - Stuff",
+  "start": "2027-05-22T18:30:00",
+  "venue": "Octagon Centre",
+  "url": "https://performancevenues.group.shef.ac.uk/our-events/scott-bennett-stuff-2/",
+  "image": "https://s1.ticketm.net/dam/a/9e4/f341923c-97a2-4c7e-842f-704b960a09e4_SOURCE",
+  "until": null
+ },
+ {
   "title": "Chloe Petts",
   "start": "2027-05-26T18:30:00",
   "venue": "The Steamworks",
@@ -621,6 +725,14 @@
   "venue": "The Steamworks",
   "url": "https://leadmill.co.uk/event/mc-hammersmith-the-steamworks/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/05/mc-hammersmith-steamworks-web.jpg",
+  "until": null
+ },
+ {
+  "title": "Lucy Darling",
+  "start": "2027-05-29T19:30:00",
+  "venue": "Sheffield City Hall Oval Hall",
+  "url": "https://www.ticketmaster.co.uk/lucy-darling-sheffield-29-05-2027/event/3500657ADE4BAA79",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/805/b5b74653-62b0-4ef6-b329-58bcef1fb805_SOURCE",
   "until": null
  },
  {
@@ -641,7 +753,7 @@
  },
  {
   "title": "Lucy Beaumont: Bad At Quiz Shows, Good With Weirdos",
-  "start": "2027-06-17T19:30:00",
+  "start": "2027-06-17T19:00:00",
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/lucy-beaumont-bad-at-quiz-shows-sheffield-17-06-2027/event/350064307F1D1DC8",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/e4f/9a4367fa-fa1c-4338-9201-108cd6ebfe4f_SOURCE",
@@ -725,6 +837,14 @@
   "venue": "The Steamworks",
   "url": "https://leadmill.co.uk/event/ahir-shah/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/03/ahir-shah-web.jpg",
+  "until": null
+ },
+ {
+  "title": "Simon Wozniak",
+  "start": "2027-09-30T19:30:00",
+  "venue": "The Lescar",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/simon-wozniak/simon-wozniak",
+  "image": "https://static.wegottickets.com/images/events/6abf8e0077654_event.jpeg",
   "until": null
  },
  {
@@ -821,6 +941,14 @@
   "venue": "Sheffield City Hall Oval Hall",
   "url": "https://www.ticketmaster.co.uk/paddy-mcguinness-blast-from-the-past-sheffield-20-11-2027/event/3500655DD398B694",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/bab/4ef407f5-9545-411b-9bb7-795a4c6cdbab_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Matt Richardson - Bit Much Mate",
+  "start": "2027-11-24T19:30:00",
+  "venue": "The Greystones",
+  "url": "https://stand-up.co.uk/sheffield/live-comedy/matt-richardson-bit-much-mate-1/matt-richardson-bit-much-mate-1",
+  "image": "https://static.wegottickets.com/images/events/6aaa5f3e4729f_event.jpeg",
   "until": null
  },
  {
