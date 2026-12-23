@@ -32,14 +32,6 @@
   "until": null
  },
  {
-  "title": "Fatiha el-Ghorri: Cockney Stacking Doll",
-  "start": "2027-01-08T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/fatiha-el-ghorri",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/FEG_CockneyStackingDoll_2026_11_13_Sheffield_Website_2500x1380px_v1.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779360679&s=2faa397ca47c13b8ee8dc03ce5a57099",
-  "until": null
- },
- {
   "title": "Last Laugh Comedy Club",
   "start": "2027-01-09T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
@@ -200,19 +192,19 @@
   "until": null
  },
  {
-  "title": "Amy Gledhill: Thanks For Having Me",
-  "start": "2027-02-04T20:00:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/amy-gledhill",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Amy-Gledhill-Thanks-Digital-Screens-1920_1080.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779367244&s=721c3a5810b7eff24e70a92fccc723fa",
-  "until": "2027-02-05T20:00:00"
- },
- {
   "title": "Rory Cargill & Sharifa Butterfly",
   "start": "2027-02-05T18:30:00",
   "venue": "Sheffield Plate",
   "url": "https://leadmill.co.uk/event/rory-sharifa/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/Web.png",
+  "until": null
+ },
+ {
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-05T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-05-02-2027/event/35006596971F8571",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -229,6 +221,14 @@
   "venue": "Sheffield Plate",
   "url": "https://leadmill.co.uk/event/hayley-ellis-sheffield-plate/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/09/hayley-ellis-web.jpg",
+  "until": null
+ },
+ {
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-06T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-06-02-2027/event/3500659697218583",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -256,19 +256,19 @@
   "until": null
  },
  {
-  "title": "Jack Dee: Jack's Joke Show",
-  "start": "2027-02-10T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/jack-dee-jacks-joke-show",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/JackDee_1920x1080px_Sep26.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790676752&s=19af72e0e0f21f4555de12cc11819010",
-  "until": null
- },
- {
   "title": "Alice Snedden & Rose Matafeo WiP",
   "start": "2027-02-12T18:30:00",
   "venue": "Foundry",
   "url": "https://leadmill.co.uk/event/alice-rose-wip/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2026/12/Alice-Snedden.jpg",
+  "until": null
+ },
+ {
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-12T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-12-02-2027/event/350065969ADF87C5",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -288,11 +288,11 @@
   "until": null
  },
  {
-  "title": "Alfie Moore: Acopalypse Now",
+  "title": "Last Laugh Comedy Club",
   "start": "2027-02-13T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/alfie-moore-acopalypse-now",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Acopalypse-Now_Clean_2500-x-1360-web.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1783950843&s=d52c6639acfed7ded84d54cf1b6524bc",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-13-02-2027/event/350065969AE087C9",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -328,6 +328,14 @@
   "until": null
  },
  {
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-19T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-19-02-2027/event/350065969ECD8AA8",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
+  "until": null
+ },
+ {
   "title": "Sophie Duker",
   "start": "2027-02-20T18:30:00",
   "venue": "The Steamworks",
@@ -336,11 +344,19 @@
   "until": null
  },
  {
-  "title": "Aurie Styla: Maverick",
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-20T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-20-02-2027/event/350065969ECF8AAE",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
+  "until": null
+ },
+ {
+  "title": "Last Laugh Comedy Club",
   "start": "2027-02-26T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/aurie-styla",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Aurie-Styla-Maverick.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779458513&s=e57a53de80cabb049372eaebe7f720e3",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-26-02-2027/event/35006596A38B8D5D",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -349,6 +365,14 @@
   "venue": "Frecheville Community Centre",
   "url": "https://stand-up.co.uk/sheffield/live-comedy/frecheville-comedy-night/frecheville-comedy-night",
   "image": "https://static.wegottickets.com/images/events/6ae79c53dd578_event.jpeg",
+  "until": null
+ },
+ {
+  "title": "Last Laugh Comedy Club",
+  "start": "2027-02-27T19:30:00",
+  "venue": "Sheffield City Hall Memorial Hall",
+  "url": "https://www.ticketmaster.co.uk/last-laugh-comedy-club-sheffield-27-02-2027/event/35006596A38C8D61",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/cd9/5c502837-59ca-4d96-91f8-159d1aae7cd9_SOURCE",
   "until": null
  },
  {
@@ -416,14 +440,6 @@
   "until": null
  },
  {
-  "title": "Murder, She Didn't Write",
-  "start": "2027-03-18T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/murder-she-didnt-write",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/MurderSheDidntWrite_1920-x-1080.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779361038&s=ba35c048eba4a06d15ce37f12e086b36",
-  "until": "2027-03-20T19:30:00"
- },
- {
   "title": "Andrew Bird - On Edge",
   "start": "2027-03-18T20:00:00",
   "venue": "Sheffield City Hall Memorial Hall",
@@ -448,14 +464,6 @@
   "until": null
  },
  {
-  "title": "Jack Skipper: Nothing Heavy",
-  "start": "2027-03-25T20:00:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/jack-skipper-nothing-heavy",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/Jack-Dee.png?w=360&h=201&q=100&auto=format&fit=crop&dm=1790677320&s=09c335c54c6b85b7fa7678690203e5b4",
-  "until": null
- },
- {
   "title": "Kemah Bob",
   "start": "2027-03-27T19:00:00",
   "venue": "Sheffield Plate",
@@ -472,27 +480,11 @@
   "until": null
  },
  {
-  "title": "Myra DuBois: Siren",
-  "start": "2027-04-03T14:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/myra-dubois-siren",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/Siren-UK-1920x1080-1.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790677920&s=8b0472c29e307f994cc1db719f290f4d",
-  "until": null
- },
- {
   "title": "Bianca Del Rio",
   "start": "2027-04-04T19:30:00",
   "venue": "Sheffield City Hall Oval Hall",
   "url": "https://www.ticketmaster.co.uk/bianca-del-rio-sheffield-04-04-2027/event/350065186E710CA2",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/c08/9aae7001-ffbb-44de-8e84-3435a6d85c08_SOURCE",
-  "until": null
- },
- {
-  "title": "Harriet Kemsley: Floozy",
-  "start": "2027-04-08T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/harriet-kemsley-floozy",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Harriet-Kemsley-Sheffield-Website-Image.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1796303237&s=6d7fb2c7ab44fcbe934d593515166bcd",
   "until": null
  },
  {
@@ -584,14 +576,6 @@
   "until": null
  },
  {
-  "title": "A Shoddy Detective",
-  "start": "2027-04-28T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/a-shoddy-detective",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/Shoddy-1920-x-1080.png?w=360&h=201&q=100&auto=format&fit=crop&dm=1779361595&s=f2fb7a9fab5fd5ec7c68c4306f5bc324",
-  "until": "2027-04-30T19:30:00"
- },
- {
   "title": "Lost Voice Guy",
   "start": "2027-04-29T18:30:00",
   "venue": "Foundry",
@@ -624,14 +608,6 @@
   "until": null
  },
  {
-  "title": "Margaret Thatcher: Queen of Hollywood",
-  "start": "2027-05-04T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/margaret-thatcher-queen-of-hollywood",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/2500x1380_Maggie_Sheffield_V1.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790845019&s=1a813cd6847feeecd92d08eb6008ac58",
-  "until": "2027-05-06T19:30:00"
- },
- {
   "title": "Adam Kay - This Is Going To Hurt (10 Year Anniversary Special)",
   "start": "2027-05-05T19:30:00",
   "venue": "Sheffield City Hall Memorial Hall",
@@ -645,14 +621,6 @@
   "venue": "Sheffield City Hall Oval Hall",
   "url": "https://www.ticketmaster.co.uk/shoot-from-the-hip-sheffield-07-05-2027/event/3500654E9873300F",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/e/cd5/5b37e7a8-3a92-4b9c-ab3d-263d818dfcd5_SOURCE",
-  "until": null
- },
- {
-  "title": "Rhys James: Chop Logic",
-  "start": "2027-05-14T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/rhys-james",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/RJ_ChopLogic_HeroNameTitle_1920x1080px.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1779361857&s=7f6a04b0ce8b48bc211a1bed88ca15f4",
   "until": null
  },
  {
@@ -672,27 +640,11 @@
   "until": null
  },
  {
-  "title": "Flo & Joan: With Feeling",
-  "start": "2027-05-19T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/flo-and-joan-with-feeling",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/FJWF_Ext_See_1000x584.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1795522461&s=7730255932fbb063bdeb59fbe21cd669",
-  "until": null
- },
- {
   "title": "Matt Bragg: Stand Up Comic",
   "start": "2027-05-20T19:00:00",
   "venue": "Sheffield City Hall Memorial Hall",
   "url": "https://www.ticketmaster.co.uk/matt-bragg-stand-up-comic-sheffield-20-05-2027/event/35006479E592ADC1",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/fa7/04aee24b-8061-4238-92e3-2fca72619fa7_SOURCE",
-  "until": null
- },
- {
-  "title": "Mark Steel: What The F*** is Going On?",
-  "start": "2027-05-20T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/mark-steel-2027",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/EVENTS/Montgomery/MarkSteel_WTF_Tour_1920x1080_ATG.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1795524912&s=c18faddd8a2064ff83039a087272df44",
   "until": null
  },
  {
@@ -766,14 +718,6 @@
   "url": "https://leadmill.co.uk/event/stuart-mitchell-friends-the-steamworks/",
   "image": "https://leadmill.co.uk/wp-content/uploads/2025/03/stuart-mitchell-website.jpg",
   "until": null
- },
- {
-  "title": "Gary Delaney: Gary On Laughing",
-  "start": "2027-06-29T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/gary-delaney-2027",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/Gary-Delaney-TOUR-IMAGE-900-x-505.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790847992&s=9bcb8e67c2fdf560c8f324e2471c51bc",
-  "until": "2027-06-30T19:30:00"
  },
  {
   "title": "Kate Dolan",
@@ -886,14 +830,6 @@
   "url": "https://www.ticketmaster.co.uk/chris-mccausland-waffle-sheffield-22-10-2027/event/3500655EE040E458",
   "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_700,q_75,w_700/https://s1.ticketm.net/dam/a/7cb/5e18e176-3e40-433e-801d-c1df99ad27cb_SOURCE",
   "until": null
- },
- {
-  "title": "Porridge",
-  "start": "2027-10-25T19:30:00",
-  "venue": "Montgomery Theatre",
-  "url": "https://www.sheffieldtheatres.co.uk/events/porridge",
-  "image": "https://sheffield-theatres.transforms.svdcdn.com/production/Porridge-Social_1920-x-1080px.jpg?w=360&h=201&q=100&auto=format&fit=crop&dm=1790846395&s=9d4703c3a9beba24b4abf8e5f73821b8",
-  "until": "2027-10-27T19:30:00"
  },
  {
   "title": "Joe Lycett: Do You Really Lycett? Is It, Is It Wicked?...",
